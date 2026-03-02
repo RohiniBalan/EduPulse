@@ -1,0 +1,518 @@
+/* NAVBAR */
+.navbar-container .main-title{
+    font-size: 35px;
+    font-weight: bold;
+}
+.main-title .blue{
+    color: #2563eb;
+}
+.main-title .green{
+    color: #10b981;
+}
+.navbar-container .btn,
+.navbar-container .btn:hover{
+    background-color: #10b981;
+    color: white;
+}
+.navbar-container .page-links{
+    font-size: 18px;
+}
+.page-links .link:hover{
+    text-decoration: underline #10b981;
+    color: #10b981;
+}
+
+/* LOGIN SIGNUP */
+.background{
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('./assets/classroom1.jpg') no-repeat right center fixed;
+    background-size: cover;
+    height: 100vh;
+    padding-top: 180px;
+}
+.background-signup{
+    padding-top: 120px;
+}
+.login-container{
+    margin: auto;
+    height: auto;
+    width: 350px;
+    background-color: rgb(244, 240, 240);
+    border-radius: 10px;
+    box-shadow: 3px 3px 5px rgb(196, 192, 192);
+}
+.signup-container{
+    width: 400px;
+}
+.login-container .text-feild{
+    background-color: #7ee3c1;
+    width: 280px;
+}
+.login-container .input{
+    height: 35px;
+    outline: none;
+    background:transparent;
+    border: none;
+}
+.login-container .select{
+    width: 190px;
+    outline: none;
+}
+.login-container .icon{
+    color: #2563eb;
+}
+.login-container .btn,
+.login-container .btn:hover{
+    width: 80%;
+    background-color: #2563eb;
+    color: white;
+    font-size: 19px;
+    font-weight: bold;
+}
+.login-container .link{
+    color: #2563eb;
+}
+.login-container .link:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+.login-container p{
+    font-size: 17px;
+}
+
+/* HOME PAGE */
+.home-container .heading{
+    font-size: 50px;
+}
+.first-section p{
+    font-size: 19px;
+}
+.home-container .btn-start,
+.home-container .btn-start:hover{
+    background-color: #2563eb;
+    color: white;
+    width: 120px;
+    font-size: 19px;
+}
+.home-container .first-section{
+    background-color: #e5eaf4;
+}
+.features p{
+    font-size: 17px;
+}
+.work-container{
+    background-color: #e5eaf4;
+}
+.home-container .work{
+    max-width: 270px;
+    min-width: 250px;
+    background-color: #aee7d4;
+    border-radius: 20px;
+    height: 170px;
+}
+.work-container .arrow{
+    color: #10b981;
+}
+.first-section .btn-sign,
+.first-section .btn-sign:hover{
+    background-color: #10b981;
+    color: white;
+    font-size: 17px;
+}
+
+/* TESTIMONIAL */
+.testi-card{
+    width: 500px;
+    background-color: #e5eaf4;
+    border-radius: 20px;
+}
+.testi-card p{
+    text-align: justify;
+}
+.user-icon{
+    font-size: 70px;
+    color: #10b981;   
+}
+.user{
+    color: #2563eb;
+}
+.star-icon{
+    font-size: 25px;
+    color: gold;
+}
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.controls button {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: none;
+  background-color: #cbd5e1;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.controls button.active {
+  background-color: #10b981;
+  transform: scale(1.2);
+}
+
+/* STUDENT TEACHER NAVBAR*/
+.nav-dashboard{
+    background-color: #2563eb;
+    color: white;
+}
+.nav-dashboard .logout{
+    border: 2px solid white;
+    color: white;
+}
+.nav-dashboard .logout:hover{
+    background-color:  white;
+    color: #2563eb;
+}
+
+/* STUDENT */
+/* STUDENT DASHBOARD */
+.stu-dashboard p{
+    font-size: 18px;
+}
+.center-section{
+    max-width: 1100px;
+    margin: auto;
+}
+.main-content .join-class{
+    width: 100%;
+    height: 50px;
+    font-size: 17px;
+    background-color: #2563eb;
+    color: white;
+}
+.main-content .join-class:hover{
+    width: 100%;
+    height: 50px;
+    font-size: 17px;
+    border: 2px solid #2563eb;
+    color: #2563eb;
+    font-weight: bold;
+}
+.center-section .class-card .view-btn{
+    background-color: #2563eb;
+    color: white;
+    margin-left: auto;
+    height: 40px;
+}
+.center-section .class-card .view-btn:hover{
+    border: 2px solid #2563eb;
+    background-color: white;
+    color: #2563eb;
+    margin-left: auto;
+}
+.stu-dashboard h1{
+    color: #10b981;
+}
+.classes h2{
+    color: #2563eb;
+}
+.class-card h4{
+    color: #10b981;
+}
+
+
+/* JOIN CLASS */
+.join-class{
+    padding-top: 120px;
+}
+.create-class{
+    margin-top: 150px !important;
+    background-color: white;
+}
+.create-join-container p{
+    font-size: 19px;
+    max-width: 550px;
+}
+.create-join-container h1{
+    color: #10b981;
+}
+
+/* CLASS DETAIL PAGE */
+.class-detail{
+    max-width: 800px;
+    margin: auto;
+}
+.class-detail p{
+    font-size: 17px;
+}
+.class-detail .navigate-link{
+    color:#2563eb;
+    font-size: 19px;
+}
+.class-detail .navigate-link:hover{
+    text-decoration: underline;
+}
+.class-detail .detail .code{
+    max-width: 300px;
+    min-width: 200px;  
+}
+.class-detail .btn-live{
+    background-color: #2563eb;
+    color: white;
+    height: 50px;
+    font-size: 18px;
+}
+.class-detail .btn-live:hover{
+    border: 2px solid #2563eb;
+    color: #2563eb;
+    background-color: white;
+    height: 50px;
+    font-size: 18px;
+}
+.class-detail .btn-quiz{
+    background-color: #10b981;
+    color: white;
+    height: 50px;
+    font-size: 18px;
+}
+.class-detail .btn-quiz:hover{
+    border: 2px solid #10b981;
+    color: #10b981;
+    background-color: white;
+    height: 50px;
+    font-size: 18px;
+}
+.class-detail h2{
+    color: #2563eb;
+}
+.class-detail h3{
+    color: #10b981;
+}
+
+/* QUIZ PAGE */
+.quiz-page{
+    max-width: 800px;
+    margin: auto;
+}
+
+/* LIVE CLASS */
+.live-class{
+    max-width: 700px;
+    margin: auto;
+}
+.live-class input{
+    outline: none;
+    width: 70%;
+}
+.live-class .send-btn,
+.live-class .send-btn:hover{
+    color: white;
+    background-color: #10b981;
+    width: 40px;
+}
+
+
+
+
+/* TEACHER */
+/* TEACHER DASHBOARD */
+.center-section .class-btn{
+    width: 100%;
+    height: 50px;
+    font-size: 17px;
+    background-color: orange;
+    color: white;
+}
+.center-section .class-btn:hover{
+    width: 100%;
+    height: 50px;
+    font-size: 17px;
+    border: 2px solid orange;
+    color: orange;
+    background-color: white;
+}
+.center-section .class-card .manage-btn{
+    background-color: #2563eb;
+    color: white;
+    margin-left: auto;
+    height: 40px;
+}
+.center-section .class-card .manage-btn:hover{
+    border: 2px solid #2563eb;
+    background-color: white;
+    color: #2563eb;
+    margin-left: auto;
+    height: 40px;
+}
+.center-section .class-card .session-btn{
+    background-color: #10b981;
+    color: white;
+    height: 40px;
+}
+.center-section .class-card .session-btn:hover{
+    border:2px solid #10b981;
+    color: #10b981;
+    background-color: white;
+    height: 40px;
+}
+
+/* CREATE CLASS */
+.create-class{
+    max-width: 600px;
+}
+.create-join-container label{
+    font-size: 19px;
+}
+.create-join-container .require{
+    color: red;
+}
+.create-join-container input{
+    height: 40px;
+    outline: none;
+}
+.create-join-container textarea{
+    height: 80px;
+    outline: none;
+}
+.create-join-container .create-btn,
+.create-join-container .create-btn:hover{
+    background-color: #2563eb;
+    color: white;
+    height: 40px;
+    width: 94%;
+    font-size: 19px;
+}
+.create-join-container .cancel-btn,
+.create-join-container .cancel-btn:hover{
+    background-color: #10b981;
+    color: white;
+    width: 50%;
+    height: 40px;
+    font-size: 19px;
+}
+
+/* CLASS DETAIL PAGE */
+.class-detail .btn-start-live{
+    background-color: orange;
+    color: white;
+    height: 50px;
+    font-size: 18px;
+}
+.class-detail .btn-start-live:hover{
+    border: 2px solid orange;
+    color: orange;
+    background-color: white;
+    height: 50px;
+    font-size: 18px;
+}
+.class-detail .remove-btn{
+    width: 100px;
+}
+.class-detail .remove-btn:hover{
+    width: 100px;
+    border: 2px solid red;
+    color: red;
+    background-color: white;
+}
+
+/* CREATE QUIZ PAGE */
+.create-quiz h1{
+    color: #2563eb;
+}
+.create-quiz input{
+    width: 100%;
+    outline: none;
+}
+.option input{
+    width: 40%;
+}
+.create-quiz .btn-quiz,
+.create-quiz .btn-quiz:hover{
+    background-color: #10b981;
+    color: white;
+    width: 100%;
+    height: 45px;
+    font-size: 19px;
+}
+
+
+
+/* FOOTER */
+.footer-section{
+    background: linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.8)), url('./assets/footer.jpg') no-repeat right center;
+    background-size: cover;
+    color: white;
+}
+.main-footer img{
+    cursor: pointer;
+}
+.main-footer .about-footer{
+    width: 250px;
+}
+.main-footer p,
+.main-footer span{
+    font-size: 17px;
+}
+.main-footer .about{
+    line-height: 2;
+}
+.main-footer .footer-link{
+    line-height: 2;
+    font-size: 17px;
+}
+.main-footer .footer-link:hover{
+    color: #10b981;
+    text-decoration: underline;
+}
+.main-footer .contact .mail{
+    color: brown;
+}
+.main-footer .contact .phone,
+.main-footer .contact .twitter,
+.main-footer .contact .linkedin{
+    color: rgb(28, 28, 188);
+}
+.main-footer .contact .location{
+    color:green;
+}
+.main-footer .contact .insta{
+    color: rgb(250, 98, 42);
+}
+.min-footer{
+    background-color: #2563eb;
+    color: white;
+    font-size: 18px;
+}
+
+
+/* TERMS AND CONDITION */
+.terms{
+    max-width: 700px;
+    margin: auto;
+}
+.terms .btn-register,
+.terms .btn-register:hover{
+    background-color: #10b981;
+    color: white;
+}
+.terms .main-heading{
+    background-color: #e5eaf4;
+}
+.terms ul{
+    list-style-type: disc;
+}
+.copyright{
+    background-color: #16377c;
+    color: white;
+    cursor: pointer;
+}
+.copyright span{
+    font-size: 15px;
+}
+.help{
+    margin-top: 150px;
+}
+.help .contact p{
+    font-size: 17px;
+}
